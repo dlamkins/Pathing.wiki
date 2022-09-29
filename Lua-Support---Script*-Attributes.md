@@ -57,3 +57,10 @@ end
 ```
 
 As you can see, no argument syntax is required.
+
+Arguments you provide in functions can be one of the following types:
+- **nil** - Indicated by as nil (`exampleFunction(nil)`).
+- **float** - Indicated by a number with decimal (`exampleFunction(5.3)`).
+- **int** - Indicated by a number without decimal (`exampleFunction(7)`).
+- **bool** - Indicated by either `true` or `false` (`exampleFunction(false)`).
+- **string** - Indicated by surrounding the string in double quotes (`exampleFunction("this is a string")`).

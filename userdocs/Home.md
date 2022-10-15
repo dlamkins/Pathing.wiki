@@ -1,3 +1,5 @@
+# Setup
+
 ## The Module
 
 To provide marker pack support, Blish HUD can use the "Pathing" module.  The pathing module supports using TacO style marker packs (as .taco or .zip files) in Blish HUD!
